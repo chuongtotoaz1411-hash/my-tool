@@ -1,0 +1,8 @@
+*{box-sizing:border-box;font-family:Arial}
+body{margin:0;background:#0f0f14;color:#fff}
+.center{display:flex;align-items:center;justify-content:center;height:100vh}
+header{display:flex;justify-content:space-between;padding:15px;background:#14141c}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;padding:20px}
+.card{background:#1c1c27;padding:20px;border-radius:10px}
+input,button{width:100%;padding:10px;margin:6px 0;border-radius:6px;border:none}
+button{background:#6c4cff;color:#fff;cursor:pointer}
